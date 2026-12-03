@@ -13,7 +13,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-lpaul17-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lpaul17)
 ![Status](https://img.shields.io/badge/Status-Open%20to%20Work-238636?style=for-the-badge)
-![English](https://img.shields.io/badge/English-B2-1F6FEB?style=for-the-badge)
+![English](https://img.shields.io/badge/English-B1-1F6FEB?style=for-the-badge)
 
 </div>
 
